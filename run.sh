@@ -1,0 +1,1 @@
+streamlit run webdemo.py --server.port 6006 --server.runOnSave true
